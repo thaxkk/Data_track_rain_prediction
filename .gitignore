@@ -1,0 +1,26 @@
+# --- Python & Jupyter ---
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.virtualenvs/
+venv/
+env/
+
+# --- Data & Large Files ---
+*.csv
+*.xlsx
+*.parquet
+
+
+!ready_to_train_data.csv
+
+# --- AutoGluon Specific ---
+AutogluonModels/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- Environment & Config ---
+.env
